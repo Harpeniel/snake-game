@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="src/scss/game-style.css">
+    <script src="src/script/game.js" type="module" defer></script>
+</head>
+
+<body>
+    <div id="game" class="game">
+        <div class="game__info">
+            <p id="score">Score: 0</p>
+            <p id="high-score">High-score: </p>
+        </div>
+        <div class="game__grids" id="game__grids">
+            <div id="game-over" class="game-over hide">
+                <p class="game-over__title">Game over !</p>
+                <ul class="game-over__btns">
+                    <li><a id="quit-btn" href="index.html" class="quit-btn">Quit</a></li>
+                    <li><a id="replay-btn" href="game.html" class="replay-btn">Replay</a></li>
+                </ul>
+            </div>
+            <p id="pause" class="pause hide">Pause</p>
+
+        </div>
+
+        <div class="keyboard">
+            <div class="controls">
+                <div class="controls__up" data-key="ArrowUp">
+                    <img src="./src/arrow-up.svg" alt="">
+                </div>
+                <div class="controls__left" data-key="ArrowLeft">
+                    <img src="./src/arrow-left.svg" alt="" >
+                </div>
+                <div class="controls__right" data-key="ArrowRight">
+                    <img src="./src/arrow-right.svg" alt="" >
+                </div>
+                <div class="controls__down" data-key="ArrowDown">
+                    <img src="./src/arrow-down.svg" alt="">
+                </div>
+            </div>
+            <button id="pause-btn" data-key=" ">Pause</button>
+        </div>
+        
+    </div>
+
+
+
+
+
+
+</body>
+
+</html>

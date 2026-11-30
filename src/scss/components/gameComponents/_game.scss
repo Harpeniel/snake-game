@@ -1,0 +1,30 @@
+@use '../../util/' as u;
+.game {
+    height: 100vh;
+    background: rgb(48, 12, 105);
+    border: solid 2px #000;
+    @include u.breakpoint ('medium') {
+        font-size: 1.125rem;
+    }
+    &__info {
+        display: flex;
+        justify-content: space-between;
+        color: #fff;
+        padding: 20px;
+        background: rgb(102, 25, 102);
+    }
+    &__grids {
+        position: relative;
+        display: grid;
+        grid-template-columns: repeat(20, 1fr);
+        grid-template-rows: repeat(20, 1fr);
+        width: 90vw;
+        height: 90vw;
+        border: solid 2px #fff;
+        margin: 20px auto;
+        @include u.breakpoint ('medium') {
+            width: 50vw;
+            height: 50vw;
+        };
+    }
+}

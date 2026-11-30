@@ -1,0 +1,7 @@
+@use '../../util/' as u;
+
+.pause {
+    @include u.centerInRelativeContainer;
+    color: #fff;
+    text-transform: uppercase;
+}

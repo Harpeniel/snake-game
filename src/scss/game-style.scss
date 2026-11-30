@@ -1,0 +1,16 @@
+@forward './global/gameGlobal';
+@forward './components/gameComponents/';
+
+
+.food {
+    background: rgb(37, 207, 37);
+}
+.snake {
+    background: rgb(30, 182, 241);
+    
+}
+.hide {
+    visibility: hidden;
+}
+
+

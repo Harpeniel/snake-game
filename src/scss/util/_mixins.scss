@@ -1,0 +1,22 @@
+@mixin centerInRelativeContainer () {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+$breakpoints : (
+    'medium': 800px,
+    'large': 1200px
+);
+
+@mixin breakpoint ($size) {
+    @media (width >= map-get($breakpoints, $size)) {
+        @content;
+    }
+}
+
+@mixin breakpoint-down ($size) {
+    @media (width < map-get($breakpoints, $size)) {
+        @content;
+    }
+}

@@ -1,0 +1,23 @@
+.high-score-title {
+    position: absolute;
+    bottom: 5%;
+    right: 10%;
+    color: #fff;
+    font-weight: 700;
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+.high-score-panel {
+    position: absolute;
+    bottom: 10%;
+    right: 10%;
+    padding: 0.5rem;
+    border: solid 2px rgb(25, 163, 218);
+    border-radius: 1rem;
+    li {
+        color: #fff;
+        list-style: none;
+        font-size: 1.25rem;
+        font-weight: 700;
+    }
+}

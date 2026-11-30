@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title> 
+    <link rel="stylesheet" href="src/scss/style.css">
+    <script src="src/script/index.js" type="module"></script>
+</head>
+<body>
+    <div class="dashboard">
+        <h1 class="dashboard__title">Snake game</h1>
+        <div class="dashboard__options">
+            <select name="level" id="level">
+                <option value="1000">Easy</option>
+                <option value="500">Medium</option>
+                <option value="200">Difficult</option>
+            </select>
+            <a id="btn-play" class="btn-play" href="game.html">Play</a>
+        </div>
+    </div>
+    <span class="high-score-title">High Score</span>
+
+    <div class="high-score-panel">
+        <ul>
+            <li id="easy-high-score">Easy: </li>
+            <li id="medium-high-score">Medium: </li>
+            <li id="difficult-high-score">Difficult: </li>
+        </ul>
+    </div>    
+    
+    
+</body>
+</html>

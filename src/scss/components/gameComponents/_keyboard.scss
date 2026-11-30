@@ -1,0 +1,33 @@
+@use '../../util/' as u;
+.keyboard {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    column-gap: 3rem;
+    @include u.breakpoint('medium') {
+        display: none;
+    };
+    .controls {
+        display: grid;
+        width: fit-content;
+        grid-template-columns: repeat(3, 1fr);
+        grid-template-rows: repeat(3, 1fr);
+        &__up {
+            grid-area: 1 / 2;
+        }
+        &__left {
+            grid-area: 2 / 1;
+        }
+        &__right {
+            grid-area: 2 / 3;
+        }
+        &__down {
+            grid-area : 3 / 2;
+        }
+    }
+    button {
+        padding: 0.25rem;
+    }
+}
+
+

@@ -1,0 +1,139 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+::after, ::before {
+  margin: inherit;
+  padding: inherit;
+}
+
+body {
+  min-height: 100vh;
+  overflow: hidden;
+}
+
+.game {
+  height: 100vh;
+  background: rgb(48, 12, 105);
+  border: solid 2px #000;
+}
+@media (width >= 800px) {
+  .game {
+    font-size: 1.125rem;
+  }
+}
+.game__info {
+  display: flex;
+  justify-content: space-between;
+  color: #fff;
+  padding: 20px;
+  background: rgb(102, 25, 102);
+}
+.game__grids {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(20, 1fr);
+  grid-template-rows: repeat(20, 1fr);
+  width: 90vw;
+  height: 90vw;
+  border: solid 2px #fff;
+  margin: 20px auto;
+}
+@media (width >= 800px) {
+  .game__grids {
+    width: 50vw;
+    height: 50vw;
+  }
+}
+
+.game-over {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: rgb(31, 97, 97);
+  padding: 1rem;
+  border-radius: 10px;
+}
+.game-over__title {
+  background: rgb(214, 147, 70);
+  text-align: center;
+  color: #fff;
+  font-weight: 700;
+  padding: 0.5rem;
+  margin-bottom: 5px;
+  text-transform: uppercase;
+}
+.game-over__btns {
+  display: flex;
+  justify-content: space-between;
+}
+.game-over__btns li {
+  margin: 5px;
+  border: 2px solid rgb(214, 147, 70);
+  border-radius: 5px;
+  list-style: none;
+}
+.game-over__btns a {
+  display: inline-block;
+  padding: 5px;
+  color: #fff;
+  text-decoration: none;
+}
+
+.pause {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: #fff;
+  text-transform: uppercase;
+}
+
+.keyboard {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  -moz-column-gap: 3rem;
+       column-gap: 3rem;
+}
+@media (width >= 800px) {
+  .keyboard {
+    display: none;
+  }
+}
+.keyboard .controls {
+  display: grid;
+  width: -moz-fit-content;
+  width: fit-content;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(3, 1fr);
+}
+.keyboard .controls__up {
+  grid-area: 1/2;
+}
+.keyboard .controls__left {
+  grid-area: 2/1;
+}
+.keyboard .controls__right {
+  grid-area: 2/3;
+}
+.keyboard .controls__down {
+  grid-area: 3/2;
+}
+.keyboard button {
+  padding: 0.25rem;
+}
+
+.food {
+  background: rgb(37, 207, 37);
+}
+
+.snake {
+  background: rgb(30, 182, 241);
+}
+
+.hide {
+  visibility: hidden;
+}/*# sourceMappingURL=game-style.css.map */
